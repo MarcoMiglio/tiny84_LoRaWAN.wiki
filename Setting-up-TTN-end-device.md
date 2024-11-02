@@ -3,8 +3,8 @@ Directly refer to his original [blog](https://www.iot-lab.org/blog/663/).
 
 In my application a basic "reset_ttn_fcnt.sh" (Visible in /examples/bmp280_example/reset_ttn_fcnt.sh) executable shell script was created to reset all the frame counters and deactivate downlink messages. 
 
-As a quick setup guide, the main configurations for the TTN are summarized here.  
-While creating your TTN end-device ensure to check this configurations:
+As a quick setup guide, the **main configurations** for the TTN are summarized here.  
+While creating your TTN end-device ensure to check these configurations:
 - Add a new End Device in V3 (Manual)
 - Frequency Plan: select Europe 863-870 MHz (SF9 for RX2 – recommended)
 - LoRaWAN version: 1.0.2
