@@ -3,5 +3,5 @@ Welcome to the tiny84_LoRaWAN wiki!
 ## Table of Contents
 
 - [Programming ATTiny84 using Arduino IDE](https://github.com/MarcoMiglio/tiny84_LoRaWAN/wiki/Programming-ATTiny84-using-Arduino-IDE)
-- [Setting Up TTN End-Device Sensor Node](#TODO)
+- [Setting Up TTN End-Device Sensor Node](https://github.com/MarcoMiglio/tiny84_LoRaWAN/wiki/Setting-up-TTN-end-device)
 - [AHT20 - BMP280 usage](#TODO)
