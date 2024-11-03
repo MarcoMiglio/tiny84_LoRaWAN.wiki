@@ -105,7 +105,7 @@ The `BMP280` class provides functions to initialize, read, and interpret data fr
 
 This page provides documentation for the BMP280 library. The library facilitates interaction with the BMP280 temperature and pressure sensor, optimized for ATTiny I2C communication. Please notice that the BMP280 has been tested by using the **forced mode** operation (every measurement has to be manually triggered), with the suggested settings for environmental monitoring applications (IIR filter OFF, no oversampling ratios, forced mode operation).
 
-#### 1. Public Enumerations
+##### 1. Public Enumerations
 
 - **TempUnit**  
   Defines units for temperature readings:
